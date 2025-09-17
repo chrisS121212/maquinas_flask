@@ -1,0 +1,39 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Entornos
+.venv/
+venv/
+env/
+.conda/
+
+# Flask
+instance/
+*.db_config
+*.sqlite3
+*.sqlite
+*.txt
+*.xlsx
+
+# Config/secretos
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE/OS
+.vscode/
+*.code-workspace
+.idea/
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding UTF8 .gitignore

@@ -6,5 +6,6 @@ def conectar_db():
         dbname = "maquinas",
         user = "admaquinas",
         password = "maquinasDB",
-        port = "5432"
+        port = "5432",
+        options = "-c client_encoding=UTF8"
     )
